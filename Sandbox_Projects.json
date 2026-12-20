@@ -3276,9 +3276,72 @@
         "Scene Scale",
         "Floor Height"
       ]
+    },
+    {
+      "id": 41,
+      "name": "LAST IRON - Apocalyptic Mech Shooter",
+      "tier": "5",
+      "categories": [
+        "Behaviour",
+        "Game",
+        "Simulation",
+        "Three.js"
+      ],
+      "date": "2026-12-20",
+      "desc": "LAST IRON is a sci-fi post-apocalyptic mech shooter created by Brian  Hong Jaehyung.  The city has fallen, and you pilot the last war machine. Fight waves of enemy robots, jets and monsters to save the survivors. Play now on web, PC, Android, or Quest 3 VR.",
+      "fullDesc": "LAST IRON is a sci-fi post-apocalyptic mech shooter created by Brian  Hong Jaehyung. \n\nThe city has fallen, its streets left in smoking ruins, and you are the sole survivor: the pilot of the last working war machine. Your goal is to hold out against the enemy robots and jets sent to wipe you out, then fight your way underground to bring the remaining survivors to safety.\n    \nThe mech moves like a real heavy machine. Every step lands with weight, turns are slow and deliberate, and the weapons recoil when they are fired. The Mech is equipped with a machine gun on the left mouse button and a missile launcher on the right. Keep note of the armour, boost and missiles on the HUD.\n   \nThere are three ways to play. \n\n1. Campaign mode throws wave after wave of enemies at you in the ruined city until sunrise. \n2. Mission mode takes you into a giant underground terminal, where monsters hunt by sound. You must activate three relays, defend each one while it powers up, then defeat the Maw, a huge boss, to open the survivors’ shelter. \n3. Training mode teaches the controls safely through lessons and one-on-one fights.\n      \nIn VR on Meta Quest 3, you sit inside the cockpit and look out at the battle. The controllers become the Mech’s arms: The user can aim with them, fire with the triggers, and feel every shot through the vibration. The artwork/models were created with Higgsfield, the sound was created with ElevenLabs, and the whole game runs in three.js",
+      "resourceLabel": "",
+      "resourceLink": "",
+      "gallery": [
+        {
+          "img": "",
+          "caption": ""
+        },
+        {
+          "img": "",
+          "caption": ""
+        },
+        {
+          "img": "",
+          "caption": ""
+        },
+        {
+          "img": "",
+          "caption": ""
+        },
+        {
+          "img": "",
+          "caption": ""
+        },
+        {
+          "img": "",
+          "caption": ""
+        },
+        {
+          "img": "",
+          "caption": ""
+        },
+        {
+          "img": "",
+          "caption": ""
+        },
+        {
+          "img": "",
+          "caption": ""
+        }
+      ],
+      "carousel": true,
+      "link": "",
+      "tags": [],
+      "thumb": "",
+      "youtube": "https://youtu.be/3zx3OIrfV84",
+      "videoCaption": "LAST IRON Launch Promo",
+      "videoRuntime": "00:32",
+      "specSheet": [],
+      "tunableParams": []
     }
   ],
-  "nextId": 40,
+  "nextId": 42,
   "sortMode": "tier",
   "site": {
     "eyebrow": "Browser-based creative exploration : Chris Shaw",
