@@ -3339,9 +3339,79 @@
       "videoRuntime": "00:32",
       "specSheet": [],
       "tunableParams": []
+    },
+    {
+      "id": 42,
+      "name": "Fire Generator",
+      "tier": "3",
+      "categories": [
+        "Animation Tool",
+        "Canvas",
+        "Game",
+        "Simulation"
+      ],
+      "date": "2026-12-21",
+      "desc": "Emberforge Fire Generator is a code-driven, offline animation app that models fire as a looping spine carved by rising air circles, keeping three colour lanes inside a dark rim, with smooth and pixel sprite exports. Created by Brian Hong Jaehyung.",
+      "fullDesc": "Emberforge Fire Generator is a procedural, offline animation tool built without AI image generation or external libraries, computing every frame directly in code. Its visual model treats fire as a solid, undulating body composed of one to three columns with a bulbous base, travelling S-waves, width bulges, and a flickering crown, carved from within by rising air circles. Edge and deep air circles grow, drift, break through the silhouette, and pinch off upper fragments into crescents and hooks, while a secondary set of heat circles sculpts inner colour pockets.\n        \nColour is organised into three lanes: a dark outer edge, a middle flame, and a hot core, governed by inset geometry and thickness sliders so the darkest rim always wraps bites, holes, and the underside. Timing relies on integer-cycle waves, seeded deterministic draw order, and exposure-sheet cel holds (on ones, on twos, or varied holds) sampled from each drawing's start tick to guarantee seamless loops.   \n                         \nThe generator supports both a smooth anti-aliased Canvas 2D renderer and a pixel renderer using scanline fills and inset masks, paired with live playback controls, exposure thumbnails, presets, and localStorage persistence. Exports include custom-encoded RGBA PNGs, APNGs, and TVPaint-style sprite sheets across five layouts, verified by seam, RGB outline-leakage, decode, and frame-budget tests.  \n\nCreated by Brian Hong Jaehyung.",
+      "resourceLabel": "",
+      "resourceLink": "",
+      "gallery": [
+        {
+          "img": "",
+          "caption": ""
+        },
+        {
+          "img": "",
+          "caption": ""
+        },
+        {
+          "img": "",
+          "caption": ""
+        },
+        {
+          "img": "",
+          "caption": ""
+        },
+        {
+          "img": "",
+          "caption": ""
+        },
+        {
+          "img": "",
+          "caption": ""
+        },
+        {
+          "img": "",
+          "caption": ""
+        },
+        {
+          "img": "",
+          "caption": ""
+        },
+        {
+          "img": "",
+          "caption": ""
+        }
+      ],
+      "carousel": false,
+      "link": "fire_genterator/Emberforge_Fire_Generator.html",
+      "tags": [
+        "procedural animation",
+        "effects animation",
+        "sprite sheets",
+        "seamless loops",
+        "pixel art",
+        "canvas 2d"
+      ],
+      "thumb": "",
+      "youtube": "",
+      "videoCaption": "",
+      "videoRuntime": "",
+      "specSheet": [],
+      "tunableParams": []
     }
   ],
-  "nextId": 42,
+  "nextId": 43,
   "sortMode": "tier",
   "site": {
     "eyebrow": "Browser-based creative exploration : Chris Shaw",
