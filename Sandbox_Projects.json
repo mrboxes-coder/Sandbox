@@ -3294,35 +3294,35 @@
       "resourceLink": "",
       "gallery": [
         {
-          "img": "",
+          "img": "images/last_iron01.jpg",
           "caption": ""
         },
         {
-          "img": "",
+          "img": "images/last_iron04.jpg",
           "caption": ""
         },
         {
-          "img": "",
+          "img": "images/last_iron02.jpg",
           "caption": ""
         },
         {
-          "img": "",
+          "img": "images/last_iron05.jpg",
           "caption": ""
         },
         {
-          "img": "",
+          "img": "images/last_iron06.jpg",
           "caption": ""
         },
         {
-          "img": "",
+          "img": "images/last_iron07.jpg",
           "caption": ""
         },
         {
-          "img": "",
+          "img": "images/last_iron08.jpg",
           "caption": ""
         },
         {
-          "img": "",
+          "img": "images/last_iron03.jpg",
           "caption": ""
         },
         {
@@ -3333,7 +3333,7 @@
       "carousel": true,
       "link": "https://last-iron.vercel.app",
       "tags": [],
-      "thumb": "",
+      "thumb": "images/last_iron04.jpg",
       "youtube": "https://youtu.be/3zx3OIrfV84",
       "videoCaption": "LAST IRON Launch Promo",
       "videoRuntime": "00:32",
