@@ -3357,43 +3357,43 @@
       "resourceLink": "",
       "gallery": [
         {
-          "img": "",
+          "img": "images/fire_generator08.jpg",
           "caption": ""
         },
         {
-          "img": "",
+          "img": "images/fire_generator07.jpg",
           "caption": ""
         },
         {
-          "img": "",
+          "img": "images/fire_generator02.jpg",
           "caption": ""
         },
         {
-          "img": "",
+          "img": "images/fire_generator01.jpg",
           "caption": ""
         },
         {
-          "img": "",
+          "img": "images/fire_generator04.jpg",
           "caption": ""
         },
         {
-          "img": "",
+          "img": "images/fire_generator09.jpg",
           "caption": ""
         },
         {
-          "img": "",
+          "img": "images/fire_generator05.jpg",
           "caption": ""
         },
         {
-          "img": "",
+          "img": "images/fire_generator03.jpg",
           "caption": ""
         },
         {
-          "img": "",
+          "img": "images/fire_generator06.jpg",
           "caption": ""
         }
       ],
-      "carousel": false,
+      "carousel": true,
       "link": "fire_genterator/Emberforge_Fire_Generator.html",
       "tags": [
         "procedural animation",
@@ -3403,7 +3403,7 @@
         "pixel art",
         "canvas 2d"
       ],
-      "thumb": "",
+      "thumb": "images/fire_generator08.jpg",
       "youtube": "",
       "videoCaption": "",
       "videoRuntime": "",
