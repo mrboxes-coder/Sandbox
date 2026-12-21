@@ -220,19 +220,26 @@
       "name": "Presence Theremin",
       "tier": "1",
       "categories": [
+        "Animation Tool",
         "Audio",
+        "Google",
         "MediaPipe Hands"
       ],
-      "date": "",
-      "desc": "Hand position controls pitch and volume of a Web Audio synth. An invisible instrument you play with empty air.",
-      "link": "./presence-theremin/",
+      "date": "2026-12-21",
+      "desc": "Theremin Soundscape is an interactive sound playground that transforms hand movements into eight themed soundscapes, using webcam tracking, screen position, gestures, and stereo space to explore sound through playful performance.",
+      "link": "./soundscape/soundscape.html",
       "tags": [
-        "WebCam",
-        "Hands",
-        "Web Audio"
+        "Interactive Sound",
+        "Hand Tracking",
+        "Gesture Control",
+        "Sound Design",
+        "Stereo Soundscapes",
+        "Google MediaPipe",
+        "Web Audio",
+        "Creative Exploration"
       ],
       "thumb": "",
-      "fullDesc": "",
+      "fullDesc": "Theremin Soundscape is an interactive browser project that turns hand movement into an expressive means of creating and exploring sound. The camera captures live video, which Google MediaPipe analyses to track hand position, movement speed, finger opening, and pinch gestures. These measurements shape sound continuously. Mouse, touch, and keyboard controls provide alternative ways to participate.\n               \nEight themed studies offer distinct relationships between movement and listening. Floating silk combines sustained tones, breath, and harmonic shimmer. Invisible landscape blends wind, rain, water, and resonance across four corners. Sound particles produce fragments that gather during a pinch and scatter on release. Floating instrument maps horizontal movement to pentatonic notes and vertical position to octave changes.\n     \nNarrative themes explore imagined environments and actions. Traffic moves between congested idling and vehicles passing through stereo space. The Asteroid Belt combines ethereal drifting tones with proximity warnings and hull vibrations. The Robot Walk alternates heavy mechanical footsteps with quieter scanning and processing sounds. The Tank Battle explores steam pressure, turret movement, discharge, exposure, and mechanical damage.\n           \nSound is synthesised using the Web Audio API, combining oscillators, filtered noise, envelopes, reverberation, and stereo panning. Animated fibres provide visual feedback, while smoothing helps gestures produce gradual changes.\n               \nThe project invites users to discover how spatial movement can communicate weight, atmosphere, tension, rhythm, and distance. It supports experimentation in sound design, animation, interactive media, and performance, allowing learners to investigate how gesture and sonic response create meaning. Future development could introduce recording, editable mappings, and opportunities to compose original studies through embodied creative practice.",
       "resourceLabel": "",
       "resourceLink": "",
       "gallery": [
@@ -3394,7 +3401,7 @@
         }
       ],
       "carousel": true,
-      "link": "./fire_generator/Emberforge_Fire_Generator.html",
+      "link": "./fire_genterator/Emberforge_Fire_Generator.html",
       "tags": [
         "procedural animation",
         "effects animation",
@@ -3411,7 +3418,7 @@
       "tunableParams": []
     }
   ],
-  "nextId": 43,
+  "nextId": 44,
   "sortMode": "tier",
   "site": {
     "eyebrow": "Browser-based creative exploration : Chris Shaw",
