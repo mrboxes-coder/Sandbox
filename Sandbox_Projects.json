@@ -3401,7 +3401,7 @@
         }
       ],
       "carousel": true,
-      "link": "./fire_genterator/Emberforge_Fire_Generator.html",
+      "link": "./fire_generator/Emberforge_Fire_Generator.html",
       "tags": [
         "procedural animation",
         "effects animation",
