@@ -217,8 +217,8 @@
     },
     {
       "id": 3,
-      "name": "Presence Theremin",
-      "tier": "1",
+      "name": "Theremin Soundscape",
+      "tier": "2",
       "categories": [
         "Animation Tool",
         "Audio",
@@ -238,33 +238,33 @@
         "Web Audio",
         "Creative Exploration"
       ],
-      "thumb": "",
+      "thumb": "images/theremin06.jpg",
       "fullDesc": "Theremin Soundscape is an interactive browser project that turns hand movement into an expressive means of creating and exploring sound. The camera captures live video, which Google MediaPipe analyses to track hand position, movement speed, finger opening, and pinch gestures. These measurements shape sound continuously. Mouse, touch, and keyboard controls provide alternative ways to participate.\n               \nEight themed studies offer distinct relationships between movement and listening. Floating silk combines sustained tones, breath, and harmonic shimmer. Invisible landscape blends wind, rain, water, and resonance across four corners. Sound particles produce fragments that gather during a pinch and scatter on release. Floating instrument maps horizontal movement to pentatonic notes and vertical position to octave changes.\n     \nNarrative themes explore imagined environments and actions. Traffic moves between congested idling and vehicles passing through stereo space. The Asteroid Belt combines ethereal drifting tones with proximity warnings and hull vibrations. The Robot Walk alternates heavy mechanical footsteps with quieter scanning and processing sounds. The Tank Battle explores steam pressure, turret movement, discharge, exposure, and mechanical damage.\n           \nSound is synthesised using the Web Audio API, combining oscillators, filtered noise, envelopes, reverberation, and stereo panning. Animated fibres provide visual feedback, while smoothing helps gestures produce gradual changes.\n               \nThe project invites users to discover how spatial movement can communicate weight, atmosphere, tension, rhythm, and distance. It supports experimentation in sound design, animation, interactive media, and performance, allowing learners to investigate how gesture and sonic response create meaning. Future development could introduce recording, editable mappings, and opportunities to compose original studies through embodied creative practice.",
       "resourceLabel": "",
       "resourceLink": "",
       "gallery": [
         {
-          "img": "",
+          "img": "images/theremin06.jpg",
           "caption": ""
         },
         {
-          "img": "",
+          "img": "images/theremin02.jpg",
           "caption": ""
         },
         {
-          "img": "",
+          "img": "images/theremin03.jpg",
           "caption": ""
         },
         {
-          "img": "",
+          "img": "images/theremin05.jpg",
           "caption": ""
         },
         {
-          "img": "",
+          "img": "images/theremin01.jpg",
           "caption": ""
         },
         {
-          "img": "",
+          "img": "images/theremin04.jpg",
           "caption": ""
         },
         {
